@@ -23,7 +23,7 @@ go test -v -run TestSzengine_AddRecord ./szengine
 # Run tests with coverage (opens HTML report)
 make coverage
 
-# Check coverage meets 75% threshold
+# Check coverage meets 70% threshold
 make check-coverage
 
 # Lint
@@ -91,7 +91,7 @@ Uses golangci-lint with 80+ rules. Key settings:
 
 - JSON tags use UPPER_SNAKE_CASE
 - Max line length: 120 characters (via golines)
-- Coverage threshold: 75% (file, package, total)
+- Coverage threshold: 70% (file, package, total)
 
 ## Related Repositories
 
